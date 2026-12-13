@@ -12,9 +12,26 @@
 
 Trivia Chase is a board-game trivia party game: roll, move round the board and answer 36,000 offline questions across six categories to collect every wedge. Pass one phone round, or join phones over Wi-Fi or Bluetooth. No adverts, no account and nothing to buy.
 
-- Roll, move round the board and answer questions in six categories to collect every wedge
-- Pass-and-play on one phone, or join phones over Wi-Fi or Bluetooth
-- No accounts, no adverts, no tracking
+### Questions
+
+- **36,000 questions:** Geography, Entertainment, History, Art & Literature, Science & Nature, and Sports & Leisure.
+- **Four difficulty settings:** Easy, Medium, Hard or Mixed.
+- **Fresh questions:** Recent questions are remembered so new games favour ones you haven't seen.
+- **Spoken, typed or multiple choice:** Answer aloud in group games, or type or pick an answer when practising.
+
+### Playing
+
+- **The classic board:** Roll, choose where to move, and win a wedge at each category's station.
+- **Rule choices:** Tabletop, Quick Tabletop, Modern Finish and Extended Chase.
+- **Quick Match:** Questions from all six categories without the board.
+- **Teams:** Several people can share a team on one phone.
+
+### Together
+
+- **Pass-and-play:** One phone round the table.
+- **Wi-Fi rooms:** Others join by QR code or room code on the same Wi-Fi or hotspot.
+- **Bluetooth:** Play nearby without Wi-Fi.
+- **No server:** Rooms run between the phones themselves.
 
 ## Download the Trivia Chase APK
 
