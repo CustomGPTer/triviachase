@@ -1,11 +1,10 @@
-## Trivia Chase 1.0.9
+## Trivia Chase 1.0.10
 
-The first release on torusapps.com.
+The die now shows the number you rolled.
 
-A board-game trivia party game for Android, on one phone or several.
+- A roll of 2 used to land showing 5, and a 5 used to land showing 2. The game always moved you the right number, and now the picture matches
+- The underside of the die is solid, no longer see-through
 
-- Roll, move round the board and answer questions in six categories to collect every wedge
-- Pass-and-play on one phone, or join phones over Wi-Fi or Bluetooth
-- No accounts, no adverts, no tracking
+Installs over the earlier version and keeps your saved games.
 
 Download TriviaChase.apk below, or from https://torusapps.com/triviachase/
