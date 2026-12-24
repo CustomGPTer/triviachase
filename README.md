@@ -10,14 +10,14 @@
 
 ## About Trivia Chase
 
-Trivia Chase is a board-game trivia party game: roll, move round the board and answer 36,000 offline questions across six categories to collect every wedge. Pass one phone round, or join phones over Wi-Fi or Bluetooth. No adverts, no account and nothing to buy.
+Trivia Chase is a board-game trivia party game: roll, move round the board and answer 35,968 offline questions across six categories to collect every wedge. Pass one phone round, or join phones over Wi-Fi or Bluetooth. No adverts, no account and nothing to buy.
 
 ### Questions
 
-- **36,000 questions:** Geography, Entertainment, History, Art & Literature, Science & Nature, and Sports & Leisure.
+- **35,968 questions:** Geography, Entertainment, History, Art & Literature, Science & Nature, and Sports & Leisure.
 - **Four difficulty settings:** Easy, Medium, Hard or Mixed.
 - **Fresh questions:** Recent questions are remembered so new games favour ones you haven't seen.
-- **Spoken, typed or multiple choice:** Answer aloud in group games, or type or pick an answer when practising.
+- **Spoken, typed or multiple choice:** Answer aloud in group games, or type or pick an answer when practising. Typed answers are marked like a fair quizmaster: a surname or a small slip is fine.
 
 ### Playing
 
